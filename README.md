@@ -69,10 +69,8 @@ All points are worth 1 point unless denoted by (). Points are earned by advancin
 
 |        Bonus Points       |
 | :-----------------------: |
-|Curse conqueror - Whoever conquers the most curses from all of their scoring runs combined will earn 3 bonus points towards their tourney total.|
 |Evolution Premonition - Correctly guess the evo and provide a clip to earn 1 bonus point. May earn 1 point in each type (6 total) and the run must be live (no guessing from the log or replay).|
-|Metamorphasis - Defeat Koga (or later) with a mon that does not have the original seed typing to earn 1 bonus point towards your tourney total. May earn 1 point in each type (6 total).|
-|List Loyalty - Furthest run using "Notetaker" will earn 2 bonus points.|
-|Guy from the list - take a clip of encountering Politoed against a trainer in any seed to earn 1 bonus point.|
+|For Chunk - Pour one out to honor the good boy by giving up a turn against a trainer's Granbull or Snubull by throwing a ball on the first turn. Share a clip for 2 bonus points.|
+
 
 Good Luck Challengers.
