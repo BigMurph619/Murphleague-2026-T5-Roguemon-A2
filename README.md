@@ -70,7 +70,9 @@ All points are worth 1 point unless denoted by (). Points are earned by advancin
 |        Bonus Points       |
 | :-----------------------: |
 |Evolution Premonition - Correctly guess the evo and provide a clip to earn 1 bonus point. May earn 1 point in each type (6 total) and the run must be live (no guessing from the log or replay).|
-|For Chunk - Pour one out to honor the good boy by giving up a turn against a trainer's Granbull or Snubull by throwing a ball on the first turn. Share a clip for 2 bonus points.|
+|Leaders' Legends - The single run with the most legendary Pokemon on all gym leader's combined will earn 5 bonus points. Count only Pokemon seen while the run was alive.|
+|Champion's Quest - Choose your champion! Select one "starter" under 250 BST from 1 of your 6 types. Your champion's run will earn an additional point for every gym leader and E4 member defeated. Points are added to the individual run total, not directly to your overall score. Additionally, your champion only qualifies for your one selected type. |
+|For Chunk - Honor the good boy by giving up a turn against a trainer's Granbull or Snubull by throwing a ball on the first turn. Share a clip for 2 bonus points.|
 
 
 Good Luck Challengers.
