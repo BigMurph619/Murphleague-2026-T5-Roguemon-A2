@@ -74,5 +74,19 @@ All points are worth 1 point unless denoted by (). Points are earned by advancin
 |Champion's Quest - Choose your champion! Select one "starter" under 250 BST from 1 of your 6 types. Your champion's run will earn an additional point for every gym leader and E4 member defeated. Points are added to the individual run total, not directly to your overall score. Additionally, your champion only qualifies for your one selected type. |
 |For Chunk - Honor the good boy by giving up a turn against a trainer's Granbull or Snubull by throwing a ball on the first turn. Share a clip for 2 bonus points.|
 
+<details>
+  <summary>"Legends" List (Includes Legendaries, mythicals, and Ultra Beasts)</summary>
+  <ul>
+    <li>All Gyms and Dojo</li>
+    <li>Mt. Moon</li>
+    <li>SS Anne</li>
+    <li>Rock Tunnel</li>
+    <li>Lavender Tower</li>
+    <li>Rocket Hideout</li>
+    <li>Silph Co</li>
+    <li>Pokemon Mansion</li>
+    <li>Victory Road</li>
+  </ul>
+</details>
 
 Good Luck Challengers.
