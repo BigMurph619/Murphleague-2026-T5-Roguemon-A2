@@ -75,7 +75,7 @@ All points are worth 1 point unless denoted by (). Points are earned by advancin
 |For Chunk - Honor the good boy by giving up a turn against a trainer's Granbull or Snubull by throwing a ball on the first turn. Share a clip for 2 bonus points.|
 
 <details>
-  <summary>"Legends" List (Includes Legendaries, mythicals, and Ultra Beasts)</summary>
+  <summary>"Legends" List (Includes Legendaries, Mythicals, and Ultra Beasts)</summary>
   <ul>
     <li>Zapdos</li>
 <li>Moltres</li>
