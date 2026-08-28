@@ -75,7 +75,7 @@ All points are worth 1 point unless denoted by (). Points are earned by advancin
 |For Chunk - Honor the good boy by giving up a turn against a trainer's Granbull or Snubull by throwing a ball on the first turn. Share a clip for 2 bonus points.|
 
 <details>
-  <summary>"Legends" List (Includes Legendaries, Mythicals, and Ultra Beasts)</summary>
+  <summary>"Legends" List (Includes Legendaries, Mythicals, Ultra Beasts, and Paradox Pokemon)</summary>
   <ul>
     <li>Zapdos</li>
 <li>Moltres</li>
@@ -168,6 +168,39 @@ All points are worth 1 point unless denoted by (). Points are earned by advancin
 <li>Stakataka</li>
 <li>Poipole</li>
 <li>Naganadel</li>
+<li>Phione</li>
+<li>Great Tusk</li>
+<li>Scream Tail</li>
+<li>Brute Bonnet</li>
+<li>Flutter Mane</li>
+<li>Slither Wing</li>
+<li>Sandy Shocks</li>
+<li>Iron Treads</li>
+<li>Iron Bundle</li>
+<li>Iron Hands</li>
+<li>Iron Jugulis</li>
+<li>Iron Moth</li>
+<li>Iron Thorns</li>
+<li>Roaring Moon</li>
+<li>Iron Valiant</li>
+<li>Iron Leaves</li>
+<li>Walking Wake</li>
+<li>Gouging Fire</li>
+<li>Raging Bolt</li>
+<li>Iron Boulder</li>
+<li>Iron Crown</li>
+<li>Wo-Chien</li>
+<li>Chien-Pao</li>
+<li>Ting-Lu</li>
+<li>Chi-Yu</li>
+<li>Koraidon</li>
+<li>Miraidon</li>
+<li>Okidogi</li>
+<li>Fezandipiti</li>
+<li>Munkidori</li>
+<li>Ogerpon</li>
+<li>Terapagos</li>
+<li>Pecharunt</li>
   </ul>
 </details>
 
